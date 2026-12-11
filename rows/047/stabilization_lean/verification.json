@@ -1,0 +1,35 @@
+{
+  "claim": "For any commutative ring R, the cylinder of the specified hypersurface ring is R-algebra isomorphic to a polynomial ring in five variables.",
+  "source_commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "manuscript": "An explicit failure of complex affine-space cancellation, Proposition 2.2 and section 2",
+  "source_hashes": {
+    "source/01-introduction.tex": "735089761fe623a36c91e57b98ea6d798a4b74933257fdc2d2b19fbc51269540",
+    "source/02-construction.tex": "fd10c0e2eb35a5572f43263ba88ea893551415c1807f6f6c8ad6158e64caa882",
+    "source/preamble.tex": "088a987ebe7febb1c106ab17a2dddc00fcad312407e00c8188c55ca9d32b8e88",
+    "source/LICENSE-Apache-2.0.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "predecessor": "https://github.com/piiiico/openai-math-counterexamples/pull/18",
+  "predecessor_archive": "10.5281/zenodo.25085453",
+  "theorems": [
+    "Family047Port.stabilization",
+    "Family047Port.stabilization_indexed"
+  ],
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "controls": [
+    "ring with zero divisors",
+    "zero ring",
+    "exact statement type",
+    "reversed shift yields -4",
+    "wrong-sign theorem rejected"
+  ],
+  "reproduce": "bash reproduce.sh",
+  "review": "Fresh replay by the contributing agent",
+  "license": "MIT",
+  "scope": "Cylinder isomorphism for the specified polynomial, over arbitrary commutative coefficient rings."
+}
