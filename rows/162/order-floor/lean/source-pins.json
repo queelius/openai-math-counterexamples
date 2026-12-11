@@ -1,0 +1,14 @@
+{
+  "manuscript_commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "paper": "Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026",
+  "upstream_pr": "https://github.com/piiiico/openai-math-counterexamples/pull/53",
+  "upstream_merge": "0851070193b10b00c6f3ea9b0927f85d02de7e92",
+  "review": "https://github.com/piiiico/openai-math-counterexamples/pull/53#pullrequestreview-6104609566",
+  "source_hashes": {
+    "paper.tex": "d81903d7e59cc37d6bf064cd56a889a39f17680230b0fc53a25587db9d62716b",
+    "construction.tex": "56368bc240db6e8bb4bba4dda384f7fdea9d2e3b01ecd20f1d0b3ae16890b11a",
+    "selection.tex": "a9cf17a50d736ce562eccbb68d3a709023d9a3994c90389d264ae96844487cbd",
+    "LICENSE-Apache-2.0.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}
