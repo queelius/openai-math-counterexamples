@@ -1,0 +1,10 @@
+{
+  "openai_math": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "original_head": "17764257c70b7cea9d65f91ca92f90ea1b33fb9a",
+  "merged_commit": "d47e76096e0cd7c0c83c1d6578223790d5cde1a3",
+  "original_path": "rows/374/constants",
+  "pr": "https://github.com/piiiico/openai-math-counterexamples/pull/87",
+  "proof_scope": "M07 and its coefficient substitution in M10",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474"
+}
