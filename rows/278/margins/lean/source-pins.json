@@ -1,0 +1,8 @@
+{
+  "head": "1d9ba42194f1f9271f48429f9aab575b542a591b",
+  "merge": "963e66d591bef2db09286748d4725c04139468b8",
+  "area": "rows/278/margins",
+  "openai_math": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474"
+}
