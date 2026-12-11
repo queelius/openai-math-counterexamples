@@ -1,0 +1,13 @@
+{
+  "public_audit": "https://github.com/piiiico/openai-math-counterexamples/pull/69",
+  "audit_commit": "5f896b5c32b7f4d624e811af861aa3803ec33585",
+  "merge_commit": "5a570b249ec939f90c3ccc972e2399d3749465fc",
+  "openai_source_commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "source_file_sha256": {
+    "source/01-introduction.tex": "c20517004f3a96ab331bb22428986f28851792319a601f842f66a8b9bee4d0e9",
+    "source/05-quot.tex": "f28582343689fdac296d2c8b80a6fd035a8f44286794973f5e1a955645c203c4",
+    "source/06-coefficient.tex": "b27f68fd32c623a49d1581e825f08ce333ff6192ed7128ac9e6e078cf96af38e",
+    "source/main.tex": "3f1b52407395a16fa676ea37b95a75398d0f0454de94fa8fc9e74e1f3e403cd0"
+  },
+  "claim": "The finite-pole coefficients, sharp infinity cutoff and sign of the normalized residue expression."
+}
