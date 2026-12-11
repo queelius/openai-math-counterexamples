@@ -1,0 +1,9 @@
+{
+  "openai_math": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "counterexamples_pr": "https://github.com/piiiico/openai-math-counterexamples/pull/67",
+  "original_head": "d2acdf8117c74dd527498536140b23992f65d357",
+  "merged_commit": "bdb4f7bce04149455c4671bb34cc20ffb59648c5",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "group_annihilator_source": "The original count and written model identification supply 391680."
+}
