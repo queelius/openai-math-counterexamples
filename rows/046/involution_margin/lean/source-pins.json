@@ -1,0 +1,10 @@
+{
+  "openai_math": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "counterexamples_pr": "https://github.com/piiiico/openai-math-counterexamples/pull/60",
+  "original_head": "82808258be300a9544e1928c5112915f7e2d94e4",
+  "merged_commit": "d16a8c72a3b3b2f46beb2237ab683187358b3853",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "frattini": "source/04-involution.tex, equations eq:frattini-involution through eq:acyclic-frattini",
+  "margin": "source/05-quotient.tex, equation eq:monodromy-cost and proposition prop:infinite-quotient"
+}
