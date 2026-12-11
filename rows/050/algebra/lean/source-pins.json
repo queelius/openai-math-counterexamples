@@ -1,0 +1,10 @@
+{
+  "openai_math": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "counterexamples_pr": "https://github.com/piiiico/openai-math-counterexamples/pull/77",
+  "original_head": "85e68499f2a38a37d109223df83072afefa532f5",
+  "merged_commit": "94f51722e1f9806062f0a3ae90498b5307263368",
+  "lean": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "matrix_source": "source/02-construction.tex, Lemma lem:matrix-data",
+  "bidegree_source": "source/03-ampleness.tex, Proposition prop:ampleness"
+}
