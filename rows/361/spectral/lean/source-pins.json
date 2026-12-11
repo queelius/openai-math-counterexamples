@@ -1,0 +1,16 @@
+{
+  "upstream_prefix_identities": {
+    "repository": "https://github.com/openai/math",
+    "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+    "path": "lean/OAI/Geometry/HarmonicGrowth/Counting.lean",
+    "sha256": "ed30b0ec2b13adc733745bf21773c0cee4579d48c883da357409a09d48ec51a1"
+  },
+  "partial_group_witness": {
+    "upstream_pr": "https://github.com/piiiico/openai-math-counterexamples/pull/3",
+    "source_commit": "c8876731a594566fcb24876f5969dde422e9d63e",
+    "merged_commit": "210528e3b40c6fb03b212089d8df7c545e9e3f3f",
+    "path": "rows/361/spectral/certificate.json",
+    "sha256": "d727e20a2df0bf24e0a1710ab9767502fa4dd5407af8d2b6a8a3ea83f09ed543"
+  },
+  "related_proof": "https://prove2.me/theorems/9c379b28-29cd-58fc-b249-d43ebd7967ea"
+}
