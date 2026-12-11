@@ -1,6 +1,6 @@
 # Sharp exponent and moving-cylinder thresholds for the Family 351 Ricci-flow model
 
-For the branch parameter p = 2, the exponent d(q) = (q + 1 − √((q + 1)(q − 7)))/2 has real radicand exactly when q ≥ 7. In this domain, d(q) > 2 and d(q) < 5/2 exactly when q ≥ 12. Uniform radius bounds on the specified closed moving cylinder hold exactly when q ≥ 16. For C ≥ 0, the margin (q − 28)/2 − C√q is positive exactly when √q > C + √(C² + 28), which requires q ≥ 29.
+For the branch parameter p = 2, the exponent d(q) = (q + 1 − √((q + 1)(q − 7)))/2 has nonnegative radicand exactly when q ≥ 7. In this domain, d(q) > 2 and d(q) < 5/2 exactly when q ≥ 12. Uniform radius bounds on the specified closed moving cylinder hold exactly when q ≥ 16. For C ≥ 0, the margin (q − 28)/2 − C√q is positive exactly when √q > C + √(C² + 28), which requires q ≥ 29.
 
 Two exact implementations check 45 displayed identities for doubly warped curvature, the radius-coordinate flow and the barrier algebra. The Lean follow-up proves the sharp thresholds for the scalar expressions.
 
