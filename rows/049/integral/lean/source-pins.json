@@ -1,0 +1,55 @@
+{
+  "repository": "https://github.com/openai/math",
+  "source_commit": "1581d4cbdd69a0faf34b2089614fe2a814316a6a",
+  "contribution_pr": "https://github.com/piiiico/openai-math-counterexamples/pull/8",
+  "contribution_head": "94ce744b6549fe276441c895bc975733bd0465ee",
+  "merge_commit": "211d2badba89b4bd1f8c2c5a96f6de3847cf3139",
+  "maintainer_replay": "https://github.com/piiiico/openai-math-counterexamples/pull/8#issuecomment-6248780680",
+  "license": "Apache-2.0",
+  "source_files": [
+    {
+      "path": "lean/OAI/AlgebraicGeometry/AbhyankarSathaye/Identities.lean",
+      "sha256": "821185a3f4e290139437d03fac7e77bd07c0c17ebde1bb12557e3a4b17791bb0"
+    },
+    {
+      "path": "lean/OAI/AlgebraicGeometry/AbhyankarSathaye/Quotient.lean",
+      "sha256": "a9ca84c304ea3e6c692f101399eb0be4510e9942d9df4c81d1a0fb36efafe065"
+    },
+    {
+      "path": "lean/OAI/AlgebraicGeometry/AbhyankarSathaye/LiftingIdentities.lean",
+      "sha256": "96493e2252652628a81442007f1166ac4c9556e7a64ba85b7bca80d1abff0ccb"
+    },
+    {
+      "path": "lean/OAI/AlgebraicGeometry/AbhyankarSathaye/Reconstruction.lean",
+      "sha256": "e3d5adf0a453e79048927bdef4de1f2984eb8ebe8879414614c45210f441429d"
+    },
+    {
+      "path": "lean/OAI/AlgebraicGeometry/AbhyankarSathaye/Lifting.lean",
+      "sha256": "1572068ef8754f570b77049940b69f9c6fe4450390f818394c40f5a9af1dd323"
+    },
+    {
+      "path": "lean/OAI/AlgebraicGeometry/AbhyankarSathaye/Plane.lean",
+      "sha256": "048bdff674496e8f346f41c505a1f3ff74f2e29d3a50f12e005efe2ab6f82ed3"
+    },
+    {
+      "path": "lean/OAI/AlgebraicGeometry/AbhyankarSathaye/Presentation.lean",
+      "sha256": "0e7b8ed7ab6d7634969b226198f273458b4a7c0b5737a803584f5c17a8e1b6a0"
+    },
+    {
+      "path": "lean/OAI/AlgebraicGeometry/AbhyankarSathaye/Fiber.lean",
+      "sha256": "d00e86d6250e5f0b63af7a486134d58fe2d60b50c1ff8c6f1d109f6d44156c49"
+    },
+    {
+      "path": "lean/OAI/AlgebraicGeometry/AbhyankarSathaye/CriticalPoint.lean",
+      "sha256": "8482fed2b765a9cdcbb651302ce0f1dd9916a009bd785bca371640b01974e33b"
+    },
+    {
+      "path": "lean/OAI/AlgebraicGeometry/AbhyankarSathaye/NonCoordinate.lean",
+      "sha256": "4d65effda7f183af78ad4c46ad3ea01cf9eb9ec8cc9aba113160a2e61f3c2ac8"
+    },
+    {
+      "path": "lean/OAI/AlgebraicGeometry/AbhyankarSathaye/Stabilization.lean",
+      "sha256": "c679b604d36b8d6275e0b3924dd2269d25e08f4cda4b29d3770997f1dc7ada99"
+    }
+  ]
+}

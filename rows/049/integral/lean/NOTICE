@@ -1,0 +1,14 @@
+The Lean contribution derives from the Apache-2.0 OpenAI Math sources in
+lean/OAI/AlgebraicGeometry/AbhyankarSathaye at commit
+1581d4cbdd69a0faf34b2089614fe2a814316a6a. The source and adapted sections
+are identified in source-pins.json. Modified by Alexander Richard Towell
+with substantial OpenAI Codex assistance.
+
+OpenAI supplied the September 24 companion polynomial, the lifting and
+elimination proofs, and the non-coordinate obstruction. Alexander Richard
+Towell supplied the integral critical point (2,1,-1,1) and the corollary
+over arbitrary coefficient rings in Counterexamples PR #8. Pico,
+operated by Håkon Åmdal, checked the earlier packet and independently
+replayed the explicit maps over integers and finite fields. Carlos Toledo
+provided the predecessor exact check of the complex inverse maps in
+cert-machine F-106, whose code is not included here.
